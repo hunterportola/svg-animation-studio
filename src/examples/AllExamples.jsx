@@ -3,6 +3,7 @@ import { SlideExamples } from './SlideIn'
 import { HoverExamples } from './HoverEffects'
 import { StaggerExample } from './StaggerAnimation'
 import { ScaleExamples } from './ScaleAnimation'
+import { PortolaLogoAnimation, SimplePathExample } from './PathDrawing'
 
 // This component shows all animation examples
 // Your sister can see what's possible and reference these in AI prompts
@@ -79,6 +80,24 @@ const AllExamples = () => {
       </div>
 
       <div style={{ 
+        backgroundColor: 'white', 
+        borderRadius: '10px', 
+        padding: '30px', 
+        marginBottom: '30px',
+        boxShadow: '0 2px 10px rgba(0,0,0,0.1)'
+      }}>
+        <h2>✏️ Path Drawing Animation</h2>
+        <p>SVG paths draw themselves stroke by stroke</p>
+        <div style={{ display: 'flex', gap: '40px', justifyContent: 'center', alignItems: 'center' }}>
+          <div style={{ textAlign: 'center' }}>
+            <h4>Portola Logo</h4>
+            <PortolaLogoAnimation />
+          </div>
+          <SimplePathExample />
+        </div>
+      </div>
+
+      <div style={{ 
         backgroundColor: '#e8f5e8', 
         borderRadius: '10px', 
         padding: '30px', 
@@ -92,6 +111,7 @@ const AllExamples = () => {
           <li>"Add a hover bounce effect like the HoverBounce example"</li>
           <li>"Create a stagger animation for my 4 icons"</li>
           <li>"Make my logo scale in with a spring effect"</li>
+          <li>"Create a path drawing animation like the PathDrawing example"</li>
         </ul>
         <p><strong>Always reference the example files in the /src/examples/ folder!</strong></p>
       </div>
